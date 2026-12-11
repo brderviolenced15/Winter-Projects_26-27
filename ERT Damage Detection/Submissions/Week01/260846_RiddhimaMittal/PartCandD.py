@@ -2,7 +2,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 import os
 from sklearn.linear_model import LinearRegression
-from week1 import fit_bar, design_matrix
+from week01 import fit_bar, design_matrix
 from pathlib import Path
 
 DATA_PATH = (
